@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://zentinelproxy.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-js-banner-on-dark.svg">
-      <img alt="Zentinel JavaScript agent" src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-js-banner-on-light.svg" height="64">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-js-dark.webp">
+      <img alt="Zentinel JavaScript agent: Your own request logic in JavaScript." src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-js-light.webp">
     </picture>
   </a>
 </p>
